@@ -153,7 +153,12 @@ function App() {
     <div className="site">
       <div className="barre-haute">
         <span>TECHNOLOGIES & SERVICES</span>
-        <span>Carrefour Coconut · Logoté · Lomé, TOGO</span>
+
+        <div className="barre-haute-infos">
+          <span>⌖ Carrefour Coônut, Logoté, Lomé – TOGO</span>
+          <a href="https://wa.me/22890934750">90 93 47 50</a>
+          <a href="https://wa.me/22898448097">98 44 80 97</a>
+        </div>
       </div>
 
       <header className="entete">
@@ -196,13 +201,25 @@ function App() {
               VOTRE PARTENAIRE TECHNOLOGIQUE À LOMÉ
             </div>
 
-            <h1 className="apparition">
-              Construire
-              <br />
-              aujourd'hui
-              <br />
-              <em>le monde connecté.</em>
-            </h1>
+            <div className="hero-marque apparition">
+              <div className="hero-logo" aria-label="Logo ST">
+                S<span>T</span>
+              </div>
+
+              <div className="hero-marque-texte">
+                <h1 className="samtu-machine" aria-label="SAMTU TECH">
+                  {"SAMTU TECH".split("").map((lettre, index) => (
+                    <span key={index} style={{ "--i": index }}>
+                      {lettre === " " ? "\u00A0" : lettre}
+                    </span>
+                  ))}
+                </h1>
+
+                <p className="hero-slogan">
+                  Construire aujourd'hui le monde connecté.
+                </p>
+              </div>
+            </div>
 
             <p className="hero-description apparition">
               SAMTU TECH présente ses domaines d'activité :
@@ -218,14 +235,6 @@ function App() {
                 Nous contacter <span>↓</span>
               </a>
             </div>
-
-            <div className="hero-signature apparition">
-              <span>ST</span>
-              <div>
-                <strong>SAMTU TECH</strong>
-                <small>TECHNOLOGIES & SERVICES</small>
-              </div>
-            </div>
           </div>
 
           <div className="hero-visuel apparition">
@@ -234,7 +243,7 @@ function App() {
             <div className="hero-cercle hero-cercle-trois"></div>
 
             <div className="hero-embleme">
-              <span>ST</span>
+              <strong>ST</strong>
               <small>SAMTU TECH</small>
             </div>
 
@@ -242,7 +251,6 @@ function App() {
             <span className="hero-etiquette etiquette-bas">
               TECHNOLOGIES & SERVICES
             </span>
-            <span className="hero-etoile">✳</span>
           </div>
 
           <div className="hero-bas">
@@ -254,13 +262,9 @@ function App() {
         <section className="bandeau">
           <div className="bandeau-interieur">
             <span>TÉLÉCOMMUNICATION</span>
-            <i>✳</i>
             <span>ÉLECTRICITÉ</span>
-            <i>✳</i>
             <span>RÉSEAUX</span>
-            <i>✳</i>
             <span>MAINTENANCE</span>
-            <i>✳</i>
             <span>SAMTU TECH</span>
           </div>
         </section>
@@ -388,8 +392,7 @@ function App() {
               <div className="affiche-introuvable">
                 <strong>Affiche SAMTU TECH introuvable</strong>
                 <p>
-                  Vérifiez que le fichier
-                  samtu-tech-affiche-officielle.png se trouve
+                  Vérifiez que le fichier image est bien présent
                   dans le dossier public/images.
                 </p>
               </div>
@@ -440,7 +443,7 @@ function App() {
 
             <div className="contact-localisation">
               <span>⌖</span>
-              Carrefour Coconut, Logoté, Lomé – TOGO
+              Carrefour Coônut, Logoté, Lomé – TOGO
             </div>
           </div>
 
